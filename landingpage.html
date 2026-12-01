@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GastosTracker - Take Control of Your Expenses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/landingpage.css" />
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Added a small inline style to make sure the image fits perfectly in the icon container -->
+    <style>
+      .logo-icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        border-radius: inherit;
+      }
+      .app-icon-large img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        border-radius: inherit;
+        transform: scale(
+          1.1
+        ); /* Slight scale to match the mockup's prominent logo */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="logo-container">
+        <div class="logo-icon">
+          <!-- Replaced SVG with your actual logo image -->
+          <img src="gastos_logo.png" alt="GastosTracker Logo" />
+        </div>
+        <div class="logo-text">
+          <span class="brand">Gastos<span>Tracker</span></span>
+          <span class="tagline">SPEND SMARTER. LIVE BETTER.</span>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#home" data-target="home-page">Home</a>
+        <a href="#features" data-target="home-page">Features</a>
+        <a href="#about" data-target="about-page">About</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="login.php" class="btn btn-text">Log in</a>
+        <a href="register.php" class="btn btn-primary">Get started</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id=home class="hero">
+      <div class="hero-content">
+        <div class="pill-badge">
+          <i data-lucide="sparkles" size="14"></i>
+          Expense clarity, powered by AI
+        </div>
+        <h1 class="hero-title">
+          Take control of<br />
+          your <span class="gradient-text">expenses.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Track your daily expenses, manage your budgets, and make smarter
+          spending decisions with the power of AI.
+        </p>
+
+        <div class="hero-cta">
+          <a href="register.php" class="btn btn-primary btn-lg"
+            >Get started <i data-lucide="chevron-right" size="18"></i
+          ></a>
+          <a href="#features" class="btn btn-outline btn-lg"
+            >Explore features</a
+          >
+        </div>
+
+        
+      </div>
+
+      <div class="hero-visual">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+
+        <div class="mockup-card">
+          <div class="mockup-header">
+            <div>
+              <span class="mockup-label">Monthly expenses</span>
+              <h2 class="mockup-amount">₱10,869</h2>
+            </div>
+            <span class="badge badge-green">On track</span>
+          </div>
+
+          <div class="mockup-chart">
+            <div class="bar" style="height: 45%"></div>
+            <div class="bar" style="height: 65%"></div>
+            <div class="bar" style="height: 35%"></div>
+            <div class="bar" style="height: 80%"></div>
+            <div class="bar" style="height: 55%"></div>
+            <div class="bar" style="height: 95%"></div>
+            <div class="bar" style="height: 70%"></div>
+            <div class="bar" style="height: 60%"></div>
+            <div class="bar" style="height: 85%"></div>
+          </div>
+
+          <div class="mockup-footer">
+            <div class="mockup-stat">
+              <div class="stat-dot" style="background: #8b5cf6"></div>
+              Food
+              <div class="stat-val">₱3,110</div>
+            </div>
+            <div class="mockup-stat">
+              <div class="stat-dot" style="background: #f43f5e"></div>
+              Bills
+              <div class="stat-val">₱4,179</div>
+            </div>
+          </div>
+
+          <!-- Floating Insight Card -->
+          <div class="insight-card">
+            <div class="insight-icon">
+              <i data-lucide="sparkles" size="16"></i>
+            </div>
+            <div class="insight-text">
+              <span class="insight-label">Smart insight</span>
+              <p>You can save ₱1,240 this month.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+      <div class="section-header">
+        <span class="eyebrow">EVERYTHING YOU NEED</span>
+            <h2>Spend with intention, not uncertainty.</h2>
+        <p>
+          A focused toolkit designed exclusively to help you understand and
+          control expenses.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="smartphone"></i></div>
+          <h3>Smart expense tracking</h3>
+          <p>Record and organize daily expenses in seconds.</p>
+          <a href="#" class="learn-more"
+            >Learn more <i data-lucide="chevron-right" size="14"></i
+          ></a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="layout-grid"></i></div>
+          <h3>Expense categorization</h3>
+          <p>See where every peso goes with clear categories.</p>
+          <a href="#" class="learn-more"
+            >Learn more <i data-lucide="chevron-right" size="14"></i
+          ></a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="credit-card"></i></div>
+          <h3>Budget planning</h3>
+          <p>Set realistic limits and monitor progress with ease.</p>
+          <a href="#" class="learn-more"
+            >Learn more <i data-lucide="chevron-right" size="14"></i
+          ></a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="bar-chart-2"></i></div>
+          <h3>Visual reports</h3>
+          <p>Turn spending activity into clear, useful insights.</p>
+          <a href="#" class="learn-more"
+            >Learn more <i data-lucide="chevron-right" size="14"></i
+          ></a>
+        </div>
+
+        <div class="feature-card active">
+          <div class="feature-icon"><i data-lucide="sparkles"></i></div>
+          <h3>AI expense assistant</h3>
+          <p>Ask questions and get personalized guidance.</p>
+          <a href="#" class="learn-more text-white"
+            >Learn more <i data-lucide="chevron-right" size="14"></i
+          ></a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="trending-up"></i></div>
+          <h3>Predictive insights</h3>
+          <p>Spot patterns and anticipate possible overspending.</p>
+          <a href="#" class="learn-more"
+            >Learn more <i data-lucide="chevron-right" size="14"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Section -->
+    <section  id="about" class="bottom-cta">
+      <h2 class="h2">About GastosTracker</h2>
+          <p class="p">Discover the purpose, mission, and vision driving our platform.</p>
+        </div>
+      <div class="cta-container">
+        <div class="cta-visual">
+          <!-- Replaced the CSS-drawn 3D icon with your actual logo image -->
+          <div class="app-icon-large">
+            <img src="ai-robot.png" alt="GastosTracker App Icon" />
+          </div>
+          <div class="floating-stat">
+            <i data-lucide="trending-up" size="20" class="text-primary"></i>
+            <div class="stat-content">
+              <strong>21% clearer</strong>
+              <span>spending visibility</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-content">
+          <span class="eyebrow">BUILT FOR EVERYDAY SPENDING</span>
+          <h2>A calmer way to manage your expenses.</h2>
+          <p>
+            GastosTracker brings the simple, friendly experience of our mobile
+            app to a spacious web platform. Every chart, budget, and AI insight
+            is focused on one goal: helping you make better decisions about what
+            you spend.
+          </p>
+          <a href="register.php" class="btn btn-primary btn-lg"
+            >Start tracking for free</a>
+        </div>
+      </div>
+
+
+        <!-- New Grid Layout for About Info -->
+        <div class="about-grid">
+          
+          <!-- Card 1: Purpose -->
+          <div class="about-card">
+            <div class="about-icon">
+              <i data-lucide="target" size="28"></i>
+            </div>
+            <h3>01. Our Purpose</h3>
+            <p>
+              GastosTracker aims to promote better financial awareness by helping users 
+              keep track of their expenses. Through organized expense records and easy-to-understand 
+              summaries, users can make smarter spending decisions and develop responsible financial habits.
+            </p>
+          </div>
+
+          <!-- Card 2: Mission -->
+          <div class="about-card">
+            <div class="about-icon">
+              <i data-lucide="rocket" size="28"></i>
+            </div>
+            <h3>02. Our Mission</h3>
+            <p>
+              To provide an accessible and user-friendly expense-tracking platform that makes 
+              managing personal finances easier, more organized, and more convenient for everyone.
+            </p>
+          </div>
+
+          <!-- Card 3: Vision -->
+          <div class="about-card">
+            <div class="about-icon">
+              <i data-lucide="eye" size="28"></i>
+            </div>
+            <h3>03. Our Vision</h3>
+            <p>
+              To encourage individuals to become more financially responsible by making expense 
+              tracking a simple part of their everyday lives.
+            </p>
+          </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="logo-container footer-logo">
+          <div class="logo-icon small">
+            <img src="gastos_logo.png" alt="GastosTracker Logo" />
+          </div>
+          <div class="logo-text">
+            <span class="brand text-white">Gastos<span>Tracker</span></span>
+            <span class="tagline" style="color: #9ca3af"
+              >SPEND SMARTER. LIVE BETTER.</span
+            >
+          </div>
+        </div>
+        <p class="footer-tagline">
+          Smart expense tracking for everyday Filipinos.
+        </p>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="#">Contact</a>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+        <p class="copyright">© 2026 GastosTracker. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
